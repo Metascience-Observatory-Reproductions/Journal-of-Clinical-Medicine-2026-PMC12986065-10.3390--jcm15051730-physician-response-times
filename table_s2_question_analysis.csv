@@ -1,0 +1,31 @@
+Q_ID,Domain,Category,Difficulty,Correct_Ans,AI_Resp,AI_Corr,AI_Conf,Surg_Corr,Surg_%,Surg_Time,Gastro_Corr,Gastro_%,Gastro_Time,Emerg_Corr,Emerg_%,Emerg_Time,Total_Corr,Human_%,Error%
+1,Diagnosis,Acute Calculous Cholecystitis,Easy,A,A,1,0.932,7,70,100.7,6,60,100.7,8,80,100.2,21,70.0,30.0
+2,Diagnosis,Acute Calculous Cholecystitis,Medium,B,B,1,0.908,10,100,87.6,7,70,103.8,7,70,97.7,24,80.0,20.0
+3,Diagnosis,Acute Calculous Cholecystitis,Hard,C,C,1,0.921,6,60,108.9,8,80,91.0,5,50,100.5,19,63.3,36.7
+4,Diagnosis,Acute Acalculous Cholecystitis,Hard,B,B,1,0.927,10,100,90.2,10,100,96.1,6,60,99.9,26,86.7,13.3
+5,Diagnosis,Complicated Cholecystitis,Medium,B,B,1,0.909,10,100,105.5,9,90,97.7,7,70,83.6,26,86.7,13.3
+6,Diagnosis,Complicated Cholecystitis,Hard,C,C,1,0.915,9,90,80.3,8,80,90.3,7,70,93.1,24,80.0,20.0
+7,Diagnosis,Mirizzi Syndrome,Hard,B,B,1,0.935,9,90,85.6,8,80,86.4,7,70,96.6,24,80.0,20.0
+8,Diagnosis,Acute Acalculous Cholecystitis,Hard,B,B,1,0.926,9,90,97.2,6,60,79.6,7,70,93.1,22,73.3,26.7
+9,Diagnosis,GB Polyps/Adenomyomatosis,Medium,C,C,1,0.922,9,90,104.8,7,70,87.0,9,90,99.0,25,83.3,16.7
+10,Diagnosis,Gallbladder Carcinoma,Hard,C,C,1,0.919,8,80,85.6,7,70,86.8,8,80,101.1,23,76.7,23.3
+11,Treatment,Acute Calculous Cholecystitis,Easy,B,B,1,0.93,7,70,103.0,8,80,102.6,7,70,112.2,22,73.3,26.7
+12,Treatment,Acute Calculous Cholecystitis,Medium,B,B,1,0.931,9,90,90.4,6,60,86.9,8,80,102.4,23,76.7,23.3
+13,Treatment,Acute Calculous Cholecystitis,Hard,D,D,1,0.939,9,90,85.6,8,80,116.2,8,80,92.1,25,83.3,16.7
+14,Treatment,Mirizzi Syndrome,Hard,D,D,1,0.916,9,90,86.8,10,100,94.7,8,80,88.2,27,90.0,10.0
+15,Treatment,Complicated Cholecystitis,Medium,C,C,1,0.933,6,60,86.9,7,70,98.2,7,70,92.9,20,66.7,33.3
+16,Treatment,Chronic Cholecystitis/Biliary Colic,Easy,B,B,1,0.927,9,90,92.4,8,80,106.9,7,70,111.4,24,80.0,20.0
+17,Treatment,Acute Calculous Cholecystitis,Hard,C,B,0,0.724,9,90,97.1,8,80,84.0,4,40,98.5,21,70.0,30.0
+18,Treatment,GB Polyps/Adenomyomatosis,Medium,B,B,1,0.917,8,80,87.5,9,90,88.7,7,70,93.4,24,80.0,20.0
+19,Treatment,Complicated Cholecystitis,Hard,C,C,1,0.922,8,80,85.5,9,90,98.7,5,50,95.1,22,73.3,26.7
+20,Treatment,Gallbladder Carcinoma,Hard,C,C,1,0.913,7,70,112.5,9,90,93.8,7,70,95.6,23,76.7,23.3
+21,Complications/Prognosis,Post-Cholecystectomy Complications,Medium,A,A,1,0.939,9,90,90.8,8,80,98.1,5,50,98.3,22,73.3,26.7
+22,Complications/Prognosis,Post-Cholecystectomy Complications,Hard,D,D,1,0.906,7,70,101.6,10,100,99.0,7,70,92.3,24,80.0,20.0
+23,Complications/Prognosis,GB Polyps/Adenomyomatosis,Medium,C,C,1,0.936,6,60,94.6,7,70,94.8,9,90,95.8,22,73.3,26.7
+24,Complications/Prognosis,Acute Calculous Cholecystitis,Easy,A,A,1,0.904,8,80,109.0,9,90,88.9,7,70,84.0,24,80.0,20.0
+25,Complications/Prognosis,Complicated Cholecystitis,Medium,C,C,1,0.905,10,100,103.2,8,80,114.3,6,60,114.4,24,80.0,20.0
+26,Complications/Prognosis,Gallbladder Carcinoma,Hard,C,C,1,0.921,10,100,92.8,8,80,96.6,6,60,92.3,24,80.0,20.0
+27,Complications/Prognosis,Chronic Cholecystitis/Biliary Colic,Easy,A,A,1,0.936,9,90,101.2,8,80,98.0,8,80,92.4,25,83.3,16.7
+28,Complications/Prognosis,Complicated Cholecystitis,Medium,A,A,1,0.915,8,80,90.8,6,60,78.8,6,60,94.8,20,66.7,33.3
+29,Complications/Prognosis,Post-Cholecystectomy Complications,Medium,C,C,1,0.929,8,80,99.6,10,100,89.2,9,90,103.7,27,90.0,10.0
+30,Complications/Prognosis,Gallbladder Carcinoma,Hard,D,D,1,0.931,8,80,86.4,8,80,94.5,8,80,103.9,24,80.0,20.0

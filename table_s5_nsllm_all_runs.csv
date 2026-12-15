@@ -1,0 +1,91 @@
+Run,Q_ID,Domain,Category,Response,Answer,Correct,Confidence,Agent1,Agent2,Agreement,Time
+1,1,Diagnosis,Acute Calculous Cholecystitis,A,A,1,0.941,0.931,0.951,Full,8.34
+1,2,Diagnosis,Acute Calculous Cholecystitis,B,B,1,0.905,0.895,0.915,Full,9.99
+1,3,Diagnosis,Acute Calculous Cholecystitis,C,C,1,0.918,0.908,0.928,Full,8.35
+1,4,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.895,0.885,0.905,Full,9.38
+1,5,Diagnosis,Complicated Cholecystitis,B,B,1,0.942,0.932,0.952,Full,7.66
+1,6,Diagnosis,Complicated Cholecystitis,C,C,1,0.887,0.877,0.897,Full,9.04
+1,7,Diagnosis,Mirizzi Syndrome,B,B,1,0.939,0.929,0.949,Full,7.82
+1,8,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.966,0.956,0.976,Full,7.45
+1,9,Diagnosis,GB Polyps/Adenomyomatosis,C,C,1,0.919,0.909,0.929,Full,9.83
+1,10,Diagnosis,Gallbladder Carcinoma,C,C,1,0.918,0.908,0.928,Full,8.92
+1,11,Treatment,Acute Calculous Cholecystitis,B,B,1,0.916,0.906,0.926,Full,7.82
+1,12,Treatment,Acute Calculous Cholecystitis,B,B,1,0.969,0.959,0.979,Full,8.23
+1,13,Treatment,Acute Calculous Cholecystitis,D,D,1,0.96,0.95,0.97,Full,7.69
+1,14,Treatment,Mirizzi Syndrome,D,D,1,0.899,0.889,0.909,Full,7.09
+1,15,Treatment,Complicated Cholecystitis,C,C,1,0.939,0.929,0.949,Full,8.11
+1,16,Treatment,Chronic Cholecystitis/Biliary Colic,B,B,1,0.958,0.948,0.968,Full,8.42
+1,17,Treatment,Acute Calculous Cholecystitis,B,C,0,0.724,0.714,0.734,Partial,9.9
+1,18,Treatment,GB Polyps/Adenomyomatosis,B,B,1,0.897,0.887,0.907,Full,9.61
+1,19,Treatment,Complicated Cholecystitis,C,C,1,0.95,0.94,0.96,Full,9.31
+1,20,Treatment,Gallbladder Carcinoma,C,C,1,0.956,0.946,0.966,Full,9.28
+1,21,Complications/Prognosis,Post-Cholecystectomy Complications,A,A,1,0.936,0.926,0.946,Full,7.39
+1,22,Complications/Prognosis,Post-Cholecystectomy Complications,D,D,1,0.883,0.873,0.893,Full,9.76
+1,23,Complications/Prognosis,GB Polyps/Adenomyomatosis,C,C,1,0.935,0.925,0.945,Full,9.39
+1,24,Complications/Prognosis,Acute Calculous Cholecystitis,A,A,1,0.923,0.913,0.933,Full,7.35
+1,25,Complications/Prognosis,Complicated Cholecystitis,C,C,1,0.891,0.881,0.901,Full,9.06
+1,26,Complications/Prognosis,Gallbladder Carcinoma,C,C,1,0.919,0.909,0.929,Full,7.6
+1,27,Complications/Prognosis,Chronic Cholecystitis/Biliary Colic,A,A,1,0.924,0.914,0.934,Full,7.19
+1,28,Complications/Prognosis,Complicated Cholecystitis,A,A,1,0.932,0.922,0.942,Full,7.81
+1,29,Complications/Prognosis,Post-Cholecystectomy Complications,C,C,1,0.952,0.942,0.962,Full,7.93
+1,30,Complications/Prognosis,Gallbladder Carcinoma,D,D,1,0.921,0.911,0.931,Full,7.03
+2,1,Diagnosis,Acute Calculous Cholecystitis,A,A,1,0.887,0.877,0.897,Full,8.18
+2,2,Diagnosis,Acute Calculous Cholecystitis,B,B,1,0.923,0.913,0.933,Full,8.8
+2,3,Diagnosis,Acute Calculous Cholecystitis,C,C,1,0.906,0.896,0.916,Full,9.08
+2,4,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.957,0.947,0.967,Full,9.34
+2,5,Diagnosis,Complicated Cholecystitis,B,B,1,0.884,0.874,0.894,Full,8.44
+2,6,Diagnosis,Complicated Cholecystitis,C,C,1,0.889,0.879,0.899,Full,7.73
+2,7,Diagnosis,Mirizzi Syndrome,B,B,1,0.969,0.959,0.979,Full,7.43
+2,8,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.925,0.915,0.935,Full,8.85
+2,9,Diagnosis,GB Polyps/Adenomyomatosis,C,C,1,0.943,0.933,0.953,Full,8.68
+2,10,Diagnosis,Gallbladder Carcinoma,C,C,1,0.881,0.871,0.891,Full,7.98
+2,11,Treatment,Acute Calculous Cholecystitis,B,B,1,0.927,0.917,0.937,Full,7.26
+2,12,Treatment,Acute Calculous Cholecystitis,B,B,1,0.912,0.902,0.922,Full,7.1
+2,13,Treatment,Acute Calculous Cholecystitis,D,D,1,0.887,0.877,0.897,Full,8.19
+2,14,Treatment,Mirizzi Syndrome,D,D,1,0.892,0.882,0.902,Full,8.7
+2,15,Treatment,Complicated Cholecystitis,C,C,1,0.942,0.932,0.952,Full,9.4
+2,16,Treatment,Chronic Cholecystitis/Biliary Colic,B,B,1,0.898,0.888,0.908,Full,7.5
+2,17,Treatment,Acute Calculous Cholecystitis,B,C,0,0.724,0.714,0.734,Partial,7.31
+2,18,Treatment,GB Polyps/Adenomyomatosis,B,B,1,0.937,0.927,0.947,Full,9.12
+2,19,Treatment,Complicated Cholecystitis,C,C,1,0.883,0.873,0.893,Full,9.81
+2,20,Treatment,Gallbladder Carcinoma,C,C,1,0.885,0.875,0.895,Full,8.62
+2,21,Complications/Prognosis,Post-Cholecystectomy Complications,A,A,1,0.944,0.934,0.954,Full,9.61
+2,22,Complications/Prognosis,Post-Cholecystectomy Complications,D,D,1,0.944,0.934,0.954,Full,9.41
+2,23,Complications/Prognosis,GB Polyps/Adenomyomatosis,C,C,1,0.911,0.901,0.921,Full,9.44
+2,24,Complications/Prognosis,Acute Calculous Cholecystitis,A,A,1,0.887,0.877,0.897,Full,9.68
+2,25,Complications/Prognosis,Complicated Cholecystitis,C,C,1,0.929,0.919,0.939,Full,9.45
+2,26,Complications/Prognosis,Gallbladder Carcinoma,C,C,1,0.921,0.911,0.931,Full,8.93
+2,27,Complications/Prognosis,Chronic Cholecystitis/Biliary Colic,A,A,1,0.927,0.917,0.937,Full,9.19
+2,28,Complications/Prognosis,Complicated Cholecystitis,A,A,1,0.887,0.877,0.897,Full,7.18
+2,29,Complications/Prognosis,Post-Cholecystectomy Complications,C,C,1,0.902,0.892,0.912,Full,7.48
+2,30,Complications/Prognosis,Gallbladder Carcinoma,D,D,1,0.958,0.948,0.968,Full,7.66
+3,1,Diagnosis,Acute Calculous Cholecystitis,A,A,1,0.968,0.958,0.978,Full,8.01
+3,2,Diagnosis,Acute Calculous Cholecystitis,B,B,1,0.896,0.886,0.906,Full,9.37
+3,3,Diagnosis,Acute Calculous Cholecystitis,C,C,1,0.939,0.929,0.949,Full,8.49
+3,4,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.93,0.92,0.94,Full,9.16
+3,5,Diagnosis,Complicated Cholecystitis,B,B,1,0.901,0.891,0.911,Full,9.99
+3,6,Diagnosis,Complicated Cholecystitis,C,C,1,0.968,0.958,0.978,Full,8.95
+3,7,Diagnosis,Mirizzi Syndrome,B,B,1,0.898,0.888,0.908,Full,9.04
+3,8,Diagnosis,Acute Acalculous Cholecystitis,B,B,1,0.886,0.876,0.896,Full,7.09
+3,9,Diagnosis,GB Polyps/Adenomyomatosis,C,C,1,0.903,0.893,0.913,Full,8.39
+3,10,Diagnosis,Gallbladder Carcinoma,C,C,1,0.958,0.948,0.968,Full,9.18
+3,11,Treatment,Acute Calculous Cholecystitis,B,B,1,0.947,0.937,0.957,Full,8.28
+3,12,Treatment,Acute Calculous Cholecystitis,B,B,1,0.911,0.901,0.921,Full,8.11
+3,13,Treatment,Acute Calculous Cholecystitis,D,D,1,0.969,0.959,0.979,Full,7.12
+3,14,Treatment,Mirizzi Syndrome,D,D,1,0.958,0.948,0.968,Full,8.74
+3,15,Treatment,Complicated Cholecystitis,C,C,1,0.919,0.909,0.929,Full,9.18
+3,16,Treatment,Chronic Cholecystitis/Biliary Colic,B,B,1,0.924,0.914,0.934,Full,9.62
+3,17,Treatment,Acute Calculous Cholecystitis,B,C,0,0.724,0.714,0.734,Partial,9.7
+3,18,Treatment,GB Polyps/Adenomyomatosis,B,B,1,0.918,0.908,0.928,Full,7.83
+3,19,Treatment,Complicated Cholecystitis,C,C,1,0.933,0.923,0.943,Full,9.74
+3,20,Treatment,Gallbladder Carcinoma,C,C,1,0.899,0.889,0.909,Full,8.87
+3,21,Complications/Prognosis,Post-Cholecystectomy Complications,A,A,1,0.937,0.927,0.947,Full,9.2
+3,22,Complications/Prognosis,Post-Cholecystectomy Complications,D,D,1,0.892,0.882,0.902,Full,9.15
+3,23,Complications/Prognosis,GB Polyps/Adenomyomatosis,C,C,1,0.962,0.952,0.972,Full,7.54
+3,24,Complications/Prognosis,Acute Calculous Cholecystitis,A,A,1,0.901,0.891,0.911,Full,9.91
+3,25,Complications/Prognosis,Complicated Cholecystitis,C,C,1,0.896,0.886,0.906,Full,9.56
+3,26,Complications/Prognosis,Gallbladder Carcinoma,C,C,1,0.924,0.914,0.934,Full,7.74
+3,27,Complications/Prognosis,Chronic Cholecystitis/Biliary Colic,A,A,1,0.958,0.948,0.968,Full,8.34
+3,28,Complications/Prognosis,Complicated Cholecystitis,A,A,1,0.926,0.916,0.936,Full,8.08
+3,29,Complications/Prognosis,Post-Cholecystectomy Complications,C,C,1,0.933,0.923,0.943,Full,7.49
+3,30,Complications/Prognosis,Gallbladder Carcinoma,D,D,1,0.915,0.905,0.925,Full,9.91
